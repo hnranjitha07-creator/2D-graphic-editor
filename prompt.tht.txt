@@ -1,0 +1,114 @@
+Act as an expert C programmer and software engineer.
+
+Create a COMPLETE and ORIGINAL menu-driven 2D Graphics Editor in C based on the following university assignment requirements.
+
+PROJECT REQUIREMENTS:
+
+Use a 2D character array as the drawing canvas.
+Initialize every cell of the canvas with '_' (underscore).
+Draw graphical objects using '*' (asterisk).
+Implement drawing functions for:
+
+Line
+Rectangle
+Triangle
+Circle
+The program must allow users to:
+
+Add objects
+Delete objects
+Modify objects
+Display the current picture
+Store the picture using a 2D character array.
+Maintain all graphical objects using structures.
+Assign a unique ID to every object.
+TECHNICAL REQUIREMENTS:
+
+Use modular programming.
+Create separate functions for:
+
+Canvas initialization
+Canvas display
+Drawing line
+Drawing rectangle
+Drawing triangle
+Drawing circle
+Adding objects
+Deleting objects
+Modifying objects
+Redrawing canvas
+Use arrays of structures to store objects.
+Validate user input.
+Use meaningful variable names.
+Add proper comments for every function.
+Ensure the code compiles without warnings using GCC.
+MENU OPTIONS:
+
+Display Canvas
+Add Line
+Add Rectangle
+Add Triangle
+Add Circle
+Delete Object by ID
+Modify Object by ID
+List All Objects
+Clear Canvas
+Save Canvas to File
+Load Canvas from File
+Undo Last Operation
+Exit
+IMPLEMENTATION DETAILS:
+
+Use Bresenham's Line Algorithm for drawing lines.
+Use Midpoint Circle Algorithm for drawing circles.
+Store shape properties in structures.
+When an object is deleted or modified:
+
+Clear the canvas.
+Redraw all remaining objects from the object list.
+Support at least 100 objects.
+Canvas size should be configurable (e.g., 50x50).
+EXTRA FEATURES FOR HIGHER MARKS:
+
+Object ID management.
+Undo last operation.
+Save canvas to text file.
+Load canvas from text file.
+Display total object count.
+Different drawing symbols for different shapes:
+
+Line = '*'
+Rectangle = '#'
+Triangle = '+'
+Circle = '@'
+Error handling and boundary checking.
+Well-formatted output.
+DELIVERABLES TO GENERATE:
+
+Complete source code (single-file version).
+Modular multi-file version:
+
+main.c
+graphics.c
+graphics.h
+object_manager.c
+object_manager.h
+README.md containing:
+
+Project overview
+Features
+Data structures used
+Algorithms used
+Compilation instructions
+Sample execution
+Screenshots/output examples
+Project report (2–3 pages).
+Sample test cases.
+GitHub repository structure.
+IMPORTANT:
+
+Do NOT copy code from online sources.
+Produce an original implementation.
+Explain every major function and structure.
+Follow best coding practices.
+Make the project look like a university-level submission capable of receiving full marks (5/5).
